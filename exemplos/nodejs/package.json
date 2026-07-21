@@ -1,0 +1,12 @@
+{
+  "name": "exemplo-nodejs",
+  "version": "1.0.0",
+  "description": "Exemplo mínimo de API Node.js para hospedagem em Render ou Railway",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

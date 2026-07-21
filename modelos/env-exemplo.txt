@@ -1,0 +1,15 @@
+# Renomeie este arquivo para ".env" e preencha com seus valores reais.
+# Nunca envie o arquivo ".env" preenchido para o GitHub.
+
+# Banco de dados
+DATABASE_URL=
+DB_HOST=
+DB_NAME=
+DB_USER=
+DB_PASS=
+
+# Chaves de API
+API_KEY=
+
+# Porta do servidor (a maioria das plataformas define automaticamente)
+PORT=3000
